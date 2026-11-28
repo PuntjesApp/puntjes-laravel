@@ -20,6 +20,7 @@ use Puntjes\Generated\PuntjesClient;
  * @method static \Puntjes\Generated\Campaigns\CampaignsRequestBuilder campaigns()
  * @method static \Puntjes\Generated\Client\ClientRequestBuilder client()
  * @method static \Puntjes\Generated\Customers\CustomersRequestBuilder customers()
+ * @method static \Puntjes\Generated\GiftCards\GiftCardsRequestBuilder giftCards()
  * @method static \Puntjes\Generated\Health\HealthRequestBuilder health()
  * @method static \Puntjes\Generated\Me\MeRequestBuilder me()
  * @method static \Puntjes\Generated\Partner\PartnerRequestBuilder partner()
