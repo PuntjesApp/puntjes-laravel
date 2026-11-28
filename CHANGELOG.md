@@ -5,6 +5,13 @@ Notable changes to `puntjes/laravel`. The format follows
 [semantic versioning](https://semver.org/). From 1.0.0 that promise is the ordinary
 one: a breaking change waits for the next major, so `^1.0` is safe to pin and leave.
 
+## [3.8.0](https://github.com/PuntjesApp/puntjes-laravel/compare/v3.7.0...v3.8.0) (2026-11-28)
+
+
+### Features
+
+* **deps:** require puntjes/php-sdk v3.7.0 ([#78](https://github.com/PuntjesApp/puntjes-laravel/issues/78)) ([ddc18b6](https://github.com/PuntjesApp/puntjes-laravel/commit/ddc18b6b9c52d4cc891aaa68569ef4600675d6a8))
+
 ## [3.7.0](https://github.com/PuntjesApp/puntjes-laravel/compare/v3.6.0...v3.7.0) (2026-11-11)
 
 
